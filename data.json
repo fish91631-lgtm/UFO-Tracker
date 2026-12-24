@@ -1,120 +1,21 @@
 {
-  "generated_at": "2026-12-23T08:12:56.568668+00:00",
+  "generated_at": "2026-12-24T08:09:28.800933+00:00",
   "source": "https://www.war.gov/UFO/",
-  "has_new_today": true,
-  "new_count": 4,
-  "new_ids": [
-    "r001_i0000_4348078497",
-    "r001_i0001_4348078497",
-    "r001_i0002_4348078497",
-    "r001_i0003_4348078497"
-  ],
-  "previous_run_at": "2026-12-22T08:21:18.445598+00:00",
+  "has_new_today": false,
+  "new_count": 0,
+  "new_ids": [],
+  "previous_run_at": "2026-12-23T08:12:56.569068+00:00",
   "categories": [
     "Balloon",
     "Drone",
     "UAP",
     "UFO",
-    "UMA",
-    "Uncategorised"
+    "UMA"
   ],
   "slideshow": [],
-  "entries": [
-    {
-      "id": "r001_i0000_4348078497",
-      "title_en": "Unidentified record",
-      "description_en": "",
-      "agency": "",
-      "release": "Release 01",
-      "release_n": 1,
-      "incident_date": "",
-      "incident_location": "",
-      "type": "",
-      "file_url": "",
-      "video_url": "",
-      "image_urls": [],
-      "source_csv": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-release001.csv",
-      "tags": [
-        "Uncategorised"
-      ],
-      "title_zh": "不明記錄",
-      "description_zh": "",
-      "agency_zh": "",
-      "incident_location_zh": "",
-      "type_zh": ""
-    },
-    {
-      "id": "r001_i0001_4348078497",
-      "title_en": "Unidentified record",
-      "description_en": "",
-      "agency": "",
-      "release": "Release 01",
-      "release_n": 1,
-      "incident_date": "",
-      "incident_location": "",
-      "type": "",
-      "file_url": "",
-      "video_url": "",
-      "image_urls": [],
-      "source_csv": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-release001.csv",
-      "tags": [
-        "Uncategorised"
-      ],
-      "title_zh": "不明記錄",
-      "description_zh": "",
-      "agency_zh": "",
-      "incident_location_zh": "",
-      "type_zh": ""
-    },
-    {
-      "id": "r001_i0002_4348078497",
-      "title_en": "Unidentified record",
-      "description_en": "",
-      "agency": "",
-      "release": "Release 01",
-      "release_n": 1,
-      "incident_date": "",
-      "incident_location": "",
-      "type": "",
-      "file_url": "",
-      "video_url": "",
-      "image_urls": [],
-      "source_csv": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-release001.csv",
-      "tags": [
-        "Uncategorised"
-      ],
-      "title_zh": "不明記錄",
-      "description_zh": "",
-      "agency_zh": "",
-      "incident_location_zh": "",
-      "type_zh": ""
-    },
-    {
-      "id": "r001_i0003_4348078497",
-      "title_en": "Unidentified record",
-      "description_en": "",
-      "agency": "",
-      "release": "Release 01",
-      "release_n": 1,
-      "incident_date": "",
-      "incident_location": "",
-      "type": "",
-      "file_url": "",
-      "video_url": "",
-      "image_urls": [],
-      "source_csv": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-release001.csv",
-      "tags": [
-        "Uncategorised"
-      ],
-      "title_zh": "不明記錄",
-      "description_zh": "",
-      "agency_zh": "",
-      "incident_location_zh": "",
-      "type_zh": ""
-    }
-  ],
+  "entries": [],
   "totals": {
-    "entries": 4,
+    "entries": 0,
     "translations_cached": 202
   }
 }
